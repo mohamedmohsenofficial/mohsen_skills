@@ -6,7 +6,7 @@ I'm also working toward finance and data analysis work. Those projects aren't pu
 
 ## How this repo works
 
-Every skill has its own folder inside `skills/`, with a short write-up of what I built and what I learned. The full list, split into what I've already built and what I'm still learning, is in [SKILLS.md](SKILLS.md).
+Skills are grouped by field inside `skills/`, and each skill has its own folder with a short write-up of what I built and what I learned. The full list, split into what I've already built and what I'm still learning, is in [SKILLS.md](SKILLS.md).
 
 ## Projects
 
@@ -19,6 +19,11 @@ Each project lives in its own repository.
 | [Terminal Shortcuts](https://github.com/mohamedmohsenofficial/terminal-shortcuts) | One-word terminal commands for common tasks on Linux, macOS and Windows |
 | [AnuPpuccin Pro Mod](https://github.com/mohamedmohsenofficial/anuppuccin-pro-mod) | A CSS upgrade for the AnuPpuccin theme in Obsidian |
 | [Re-Anki Cards](https://github.com/mohamedmohsenofficial/reanki) | Right-to-left Anki flashcard templates designed for focus and readability |
+
+## Browse by field
+
+- [Cloud, Servers and Systems](skills/cloud-servers-and-systems)
+- [Content, Design and Media](skills/content-design-and-media)
 
 ## Background
 

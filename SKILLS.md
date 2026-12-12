@@ -7,9 +7,9 @@
 
 | Skill | Work behind it | Write-up |
 |---|---|---|
-| Linux and command line | TDocker, TConvert, Terminal Shortcuts | [skills/01-linux-and-cli](skills/01-linux-and-cli/README.md) |
-| Docker and Podman | TDocker | [skills/01-linux-and-cli](skills/01-linux-and-cli/README.md) |
-| CSS and interface design | AnuPpuccin Pro Mod, Re-Anki Cards | [skills/02-ui-and-design](skills/02-ui-and-design/README.md) |
+| Linux and command line | TConvert, Terminal Shortcuts | [Linux](skills/cloud-servers-and-systems/linux/README.md) |
+| Docker and Podman | TDocker | [Docker](skills/cloud-servers-and-systems/docker/README.md) |
+| CSS and interface design | AnuPpuccin Pro Mod, Re-Anki Cards | [Visual Design](skills/content-design-and-media/visual-design/README.md) |
 
 ## Learning
 

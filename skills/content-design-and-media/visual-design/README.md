@@ -1,9 +1,6 @@
-# CSS and interface design
+# Visual Design
 
-## What this covers
-Improving the look and usability of tools I use daily, through custom CSS and template design.
-
-## Projects
+## Work behind this skill
 
 ### AnuPpuccin Pro Mod
 - **What it does:** a CSS upgrade for the AnuPpuccin theme in Obsidian, with refined light and dark modes, custom accent colors and a mobile-friendly layout.
